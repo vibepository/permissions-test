@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "deny": ["Bash(gh auth:*)", "Bash(security:*)", "Read(~/.config/gh/**)"]
+  }
+}
